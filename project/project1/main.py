@@ -1,4 +1,12 @@
-# 
+# Simple stock analysis tool that uses yfinance 
+# to download stock data and perform 
+# basic statistical analysis on it. 
+# The code calculates daily returns, descriptive statistics, 
+# visualizes the distribution of returns, 
+# and calculates annualized return, 
+# volatility, and Sharpe ratio.
+
+
 import yfinance as yf
 import numpy as np
 import pandas as pd
